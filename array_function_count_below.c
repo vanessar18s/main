@@ -47,20 +47,44 @@ int main() {
   double array[1000];
   double limit;
   double input;
-
-  int i;
-  int limit;
+    
+  int length = 0;
+  int count = 0;
+  int i = 0;
 
   printf("Enter a number: ");
   scanf("%lf", &input);
 
   i = 0;
-  limit = 0;
+    
+  // Get user input
+   while (input >= 0) {
+       array[i] = input;
+       ++i;
+       ++length;
+       scanf("%lf", &input);
+   }
 
-  while ( ) {
+    limit = array[0];
+    
+   // Limit
+
+  /*  i = 0;
+    
+  while (i < length) {
+      if (array[i] < limit) {
+          ++count;
+      }
+    ++i;
   }
+  
+    printf("The count is: %d\n", count);
+*/
 
-  printf("%d\n", count_below(array, length, limit);
+    int result;
+    result = count_below(array, length, limit);
+        
+    printf("%d\n", result);
 
   return 0;
 }
